@@ -1,0 +1,81 @@
+
+:root{
+  --primary-green: #198754;
+  --muted-bg: #f8f9fa;
+}
+
+
+body{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: white;
+  color: #222;
+  line-height: 1.6;
+}
+
+
+.navbar-brand { letter-spacing: 0.3px; }
+.navbar .nav-link { margin-left: .5rem; margin-right: .5rem; }
+
+
+header.bg-light { background: var(--muted-bg); }
+header .display-5 { color: var(--primary-green); }
+
+
+.card, .p-4.bg-light, .shadow {
+  border: 0;
+}
+.card img, .card .card-img-top {
+  height: 180px;
+  object-fit: cover;
+}
+
+
+.rounded-circle {
+  object-fit: cover;
+}
+
+
+.table thead th { border-bottom: 2px solid rgba(0,0,0,.05); }
+
+form .form-control {
+  border-radius: 8px;
+  box-shadow: none;
+}
+form .btn {
+  border-radius: 8px;
+}
+
+
+.progress {
+  height: 24px;
+  background-color: rgba(0,0,0,0.06);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.progress .progress-bar {
+  background: linear-gradient(90deg, rgba(25,135,84,1), rgba(16,124,71,1));
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 0.6rem;
+  font-weight: 600;
+}
+
+
+footer {
+  margin-top: 40px;
+  position: relative;
+  bottom: 0;
+}
+
+
+@media (max-width: 767px) {
+  .card img, .card .card-img-top {
+    height: 160px;
+  }
+  .navbar .nav-link { font-size: 14px; padding-left: .25rem; padding-right: .25rem;}
+}
+
+
+.text-success { color: var(--primary-green) !important; }
+.bg-success { background-color: var(--primary-green) !important; }
